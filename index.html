@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bubu &amp; Dudu 🧡</title>
+  <meta name="description" content="Our adventure together" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       HOME
+  ═══════════════════════════════════════════════ -->
+  <section id="screen-home" class="screen">
+
+    <!-- Background decorations -->
+    <span class="bg-decor bubu-wobble" style="top:6%;left:5%;opacity:.12;animation-delay:0s">🌸</span>
+    <span class="bg-decor bubu-wobble" style="top:10%;right:6%;opacity:.10;animation-delay:1.2s;font-size:1.6rem">✨</span>
+    <span class="bg-decor bubu-wobble" style="bottom:12%;left:4%;opacity:.10;animation-delay:.6s;font-size:1.6rem">💛</span>
+    <span class="bg-decor bubu-wobble" style="bottom:8%;right:5%;opacity:.12;animation-delay:1.8s">🌷</span>
+    <span class="bg-decor bubu-wobble" style="top:40%;left:3%;opacity:.08;animation-delay:.9s;font-size:1.2rem">💕</span>
+    <span class="bg-decor bubu-wobble" style="top:30%;right:3%;opacity:.08;animation-delay:1.5s;font-size:1.2rem">🌸</span>
+
+    <!-- Title -->
+    <div class="text-center mb-10 bubu-fade-up" style="margin-top:auto">
+      <h1>Bubu &amp; Dudu</h1>
+      <p class="subtitle">Our adventure together 🧡</p>
+    </div>
+
+    <!-- Avatars -->
+    <div class="avatars-row bubu-pop-in mb-12">
+
+      <!-- Bubu -->
+      <div class="avatar-wrap avatar-bubu">
+        <div class="avatar-circle-outer">
+          <div id="particles-left"></div>
+          <div class="avatar-circle">
+            <img src="images/bubu-avatar.gif" alt="Bubu" decoding="async" />
+          </div>
+        </div>
+        <span class="avatar-name-bubu">Bubu</span>
+      </div>
+
+      <!-- Heart -->
+      <div class="heart-center">🧡</div>
+
+      <!-- Dudu -->
+      <div class="avatar-wrap avatar-dudu">
+        <div class="avatar-circle-outer">
+          <div id="particles-right"></div>
+          <div class="avatar-circle">
+            <img src="images/dudu-avatar.gif" alt="Dudu" decoding="async" />
+          </div>
+        </div>
+        <span class="avatar-name-dudu">Dudu</span>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <div class="bubu-fade-up" style="animation-delay:.2s;margin-bottom:auto">
+      <button class="btn-bubu" style="padding:16px 40px;font-size:1.1rem" data-action="go-themes">
+        🐾 Discover the adventure
+      </button>
+    </div>
+
+    <p style="color:#C4A898;font-size:.875rem;font-weight:600;margin-top:20px;margin-bottom:32px;animation-delay:.4s"
+       class="bubu-fade-up">
+      5 memories to unlock together 📸
+    </p>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       THEMES
+  ═══════════════════════════════════════════════ -->
+  <section id="screen-themes" class="screen">
+
+    <!-- Decorations -->
+    <span class="bg-decor bubu-wobble" style="top:4%;left:3%;opacity:.09;animation-delay:0s">🐻</span>
+    <span class="bg-decor bubu-wobble" style="top:8%;right:4%;opacity:.09;animation-delay:1s">🌸</span>
+    <span class="bg-decor bubu-wobble" style="bottom:10%;right:5%;opacity:.09;animation-delay:.5s;font-size:1.6rem">🧡</span>
+
+    <!-- Header + Progress : centrés, largeur limitée -->
+    <div class="themes-top bubu-fade-up">
+
+      <div class="header">
+        <button class="btn-back" data-action="go-home">←</button>
+        <div class="header-title">
+          <h1><span>🐻</span> Our adventure <span>🐼</span></h1>
+        </div>
+        <div style="width:40px;height:40px"></div>
+      </div>
+
+      <div class="bubu-card progress-card">
+        <div class="progress-label">
+          <span>✨ Progress</span>
+          <span id="progress-count">0 / 5</span>
+        </div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="progress-fill" style="width:0%"></div>
+        </div>
+        <p class="progress-note" id="progress-note">📸 0 / 5 memories unlocked</p>
+      </div>
+
+    </div>
+
+    <!-- Journey : pleine largeur -->
+    <div id="themes-grid"></div>
+
+    <!-- Completion banner : centré -->
+    <div class="themes-top">
+      <div class="completion-banner bubu-pop-in" id="completion-banner" style="display:none">
+        <span style="font-size:3rem;display:inline-block" class="bubu-breathe">💛</span>
+        <h2>All themes completed!</h2>
+        <p>Your story is complete 🐻🐼</p>
+        <button class="btn-bubu" style="margin-top:20px;padding:14px 32px" data-action="go-surprise">
+          One last thing... 💌
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       QUIZ
+  ═══════════════════════════════════════════════ -->
+  <section id="screen-quiz" class="screen">
+
+    <span class="bg-decor bubu-wobble" style="top:5%;right:5%;opacity:.10;font-size:2rem">✨</span>
+    <span class="bg-decor bubu-wobble" style="bottom:12%;left:4%;opacity:.10;font-size:1.6rem;animation-delay:1s">🌸</span>
+
+    <div class="container" style="padding-top:16px">
+
+      <!-- Header -->
+      <div class="header" style="margin-bottom:24px">
+        <button class="btn-back" data-action="back-from-quiz">←</button>
+        <div class="quiz-header-center">
+          <h1>
+            <span id="quiz-theme-emoji">💕</span>
+            <span id="quiz-theme-title"></span>
+          </h1>
+          <div class="dots-row" id="quiz-dots"></div>
+        </div>
+        <div style="width:40px;height:40px"></div>
+      </div>
+
+      <!-- Card -->
+      <div class="bubu-card quiz-card bubu-pop-in">
+        <div class="text-center mb-6">
+          <span class="quiz-emoji bubu-breathe" id="quiz-emoji">💕</span>
+          <p class="quiz-meta" id="quiz-meta">Question 1 / 3</p>
+          <p class="quiz-question" id="quiz-question-text"></p>
+        </div>
+        <div class="options-list" id="quiz-options"></div>
+        <div id="quiz-result" style="display:none;margin-top:16px"></div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       UNLOCK OVERLAY
+  ═══════════════════════════════════════════════ -->
+  <section id="screen-unlock">
+    <div class="unlock-inner">
+
+      <!-- Title -->
+      <div class="bubu-pop-in">
+        <span style="font-size:3rem;display:inline-block">🎉</span>
+        <h2>Memory unlocked!</h2>
+        <p class="unlock-msg" id="unlock-msg"></p>
+      </div>
+
+      <!-- Photo card -->
+      <div class="bubu-card unlock-photo-card bubu-pop-in" style="animation-delay:.15s">
+        <img id="unlock-img" src="" alt="" />
+        <p class="unlock-photo-title" id="unlock-title"></p>
+      </div>
+
+      <!-- Quote -->
+      <div class="unlock-quote" id="unlock-quote-block" style="display:none">
+        <p id="unlock-quote-text"></p>
+        <div class="unlock-flowers">
+          <span class="bubu-wobble" style="display:inline-block;animation-delay:0s">🌸</span>
+          <span class="bubu-wobble" style="display:inline-block;animation-delay:.4s">🧡</span>
+          <span class="bubu-wobble" style="display:inline-block;animation-delay:.8s">🌸</span>
+        </div>
+      </div>
+
+      <!-- Continue -->
+      <button id="unlock-continue-btn" class="btn-dudu bubu-fade-up"
+              style="padding:12px 32px;display:none"
+              data-action="close-unlock">
+        Continue the adventure 🐾
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       SURPRISE
+  ═══════════════════════════════════════════════ -->
+  <section id="screen-surprise" class="screen">
+
+    <span class="bg-decor bubu-wobble" style="top:5%;left:4%;opacity:.12;animation-delay:0s">🌸</span>
+    <span class="bg-decor bubu-wobble" style="top:10%;right:5%;opacity:.10;animation-delay:1s">✨</span>
+    <span class="bg-decor bubu-wobble" style="bottom:15%;right:4%;opacity:.10;animation-delay:.5s">💛</span>
+    <span class="bg-decor bubu-wobble" style="bottom:10%;left:5%;opacity:.10;animation-delay:1.5s">🌷</span>
+
+    <div class="container surprise-inner">
+
+      <!-- Question state -->
+      <div id="surprise-q-state">
+        <div class="bubu-fade-up">
+          <span class="surprise-emoji bubu-float">💌</span>
+          <h2 class="surprise-title">One last question...</h2>
+          <p class="surprise-subtitle">A question you might not have expected</p>
+        </div>
+        <div class="bubu-card surprise-card bubu-pop-in" style="animation-delay:.15s">
+          <p class="surprise-question-text">What happened to me when my train left Lille?</p>
+        </div>
+        <div class="bubu-fade-up" style="animation-delay:.3s;margin-top:24px">
+          <button class="btn-bubu" style="padding:16px 40px;font-size:1.1rem" data-action="reveal-surprise">
+            💌 Reveal
+          </button>
+        </div>
+      </div>
+
+      <!-- Reveal state -->
+      <div id="surprise-reveal-state" style="display:none">
+        <div class="bubu-pop-in">
+          <span class="surprise-emoji bubu-breathe">🥺</span>
+          <h2 class="surprise-reveal-title">The truth...</h2>
+        </div>
+        <div class="bubu-card surprise-reveal-card bubu-pop-in" style="animation-delay:.2s">
+          <p class="surprise-revelation">I shed a few tears...</p>
+          <p class="surprise-revelation-sub">Because you were already missed.</p>
+        </div>
+        <div class="surprise-flowers bubu-fade-up" style="animation-delay:.5s">
+          <span class="bubu-wobble" style="display:inline-block;font-size:1.5rem;animation-delay:0s">🌸</span>
+          <span class="bubu-wobble" style="display:inline-block;font-size:1.8rem;animation-delay:.4s">🧡</span>
+          <span class="bubu-wobble" style="display:inline-block;font-size:1.5rem;animation-delay:.8s">🌸</span>
+        </div>
+        <div class="bubu-fade-up" style="animation-delay:.7s;margin-top:24px">
+          <button class="btn-dudu" style="padding:14px 36px;font-size:1rem" data-action="go-home">
+            Back to the start 🧡
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
