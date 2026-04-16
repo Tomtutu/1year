@@ -12,14 +12,14 @@ const THEMES = [
     description: "The magical moment we first met",
     questions: [
       {
-        question: 'Where did we first "meet"?',
+        question: 'Where did we first get to know each other?',
         options: ["At a coffee shop", "Through friends", "At a party", "Online"],
         answer: "Online",
       },
       {
         question: "What did we do the first time we met in person?",
-        options: ["Go to a restaurant", "Walk in a park", "Visit a temple", "Go to a museum"],
-        answer: "Visit a temple",
+        options: ["Go to a restaurant", "Walk in a park", "Visit a palace", "Go to a museum"],
+        answer: "Visit a palace",
       },
       {
         question: "What did I often tell you when we met in Korea?",
@@ -469,7 +469,6 @@ function openUnlock(photo) {
     continueBtn.classList.add("bubu-fade-up");
   }, 1500);
 
-  state.unlockTimer2 = setTimeout(() => closeUnlock(), 8000);
 }
 
 function closeUnlock() {
